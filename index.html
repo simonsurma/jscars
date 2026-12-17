@@ -314,7 +314,7 @@ fieldset.on{display:block;animation:fade .35s var(--ease)}
 .done p{color:var(--muted);font-size:14.5px;max-width:46ch}
 .done .ref{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.06em;color:var(--ink);background:var(--paper-2);border:1px dashed #C6BDAD;border-radius:2px;padding:10px 12px;display:inline-block;margin:16px 0 6px}
 .done .acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
-.done pre{display:none}
+.done pre{display:block;margin-top:14px;background:var(--paper-2);border:1px solid var(--line);border-radius:2px;padding:14px 16px;font-family:'JetBrains Mono',monospace;font-size:12.5px;line-height:1.6;color:var(--ink);white-space:pre-wrap;word-break:break-word;max-height:340px;overflow:auto}.done .copyhint{font-size:13.5px;line-height:1.55;color:var(--muted);margin-top:12px;max-width:52ch}.done .copyhint strong{color:var(--ink)}
 
 /* ============ NEW CARS ============ */
 .new{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:clamp(60px,7vw,100px) 0}
@@ -1082,15 +1082,15 @@ details[open] summary{color:var(--red)}
         <div class="done" id="orderDone">
           <div class="tick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></div>
           <h3>Zamówienie gotowe</h3>
-          <p>Odezwiemy się w ciągu jednego dnia roboczego. Jeśli chcesz mieć to z głowy od razu — wyślij treść na WhatsApp albo zadzwoń, wtedy zaczynamy szukać tego samego dnia.</p>
-          <div class="ref" id="orderRef">JS-0000-0000</div>
+          <p>Odezwiemy się w ciągu jednego dnia roboczego. Jeśli chcesz mieć to z głowy od razu — skopiuj treść poniżej i wyślij ją na WhatsApp (przycisk otworzy czat z gotową wiadomością) albo zadzwoń, wtedy zaczynamy szukać tego samego dnia.</p>
           <div class="acts">
             <a class="btn btn-red btn-sm" id="orderWa" href="#" target="_blank" rel="noopener">Wyślij na WhatsApp</a>
             <a class="btn btn-ghost btn-sm" id="orderMail" href="#">Wyślij e-mailem</a>
             <button type="button" class="btn btn-ghost btn-sm" id="orderCopy">Kopiuj treść</button>
             <a class="btn btn-ghost btn-sm" href="tel:+48792030878">Zadzwoń teraz</a>
           </div>
-          <pre id="orderPre"></pre>
+          <p class="copyhint"><strong>Skopiuj treść zamówienia poniżej i wyślij ją na WhatsApp</strong> (+48 792 030 878) albo e-mailem. Numer zgłoszenia: <span id="orderRef">JS-0000-0000</span> — podaj go, jeśli zadzwonisz.</p>
+          <pre id="orderPre" tabindex="0" aria-label="Treść zamówienia do skopiowania"></pre>
           <div class="sum-acts" style="margin-top:18px">
             <button type="button" class="btn btn-ghost btn-sm" id="orderAgain">Wypełnij kolejne zamówienie</button>
           </div>
@@ -1369,7 +1369,8 @@ details[open] summary{color:var(--red)}
             <a class="btn btn-ghost btn-sm" id="contactMail" href="#">Wyślij e-mailem</a>
             <button type="button" class="btn btn-ghost btn-sm" id="contactCopy">Kopiuj</button>
           </div>
-          <pre id="contactPre"></pre>
+          <p class="copyhint"><strong>Skopiuj treść wiadomości poniżej i wyślij ją na WhatsApp</strong> (+48 792 030 878) albo e-mailem.</p>
+          <pre id="contactPre" tabindex="0" aria-label="Treść wiadomości do skopiowania"></pre>
         </div>
       </div>
     </div>
